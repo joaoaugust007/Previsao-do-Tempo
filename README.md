@@ -108,7 +108,7 @@ A aplicação apresenta uma interface intuitiva, permitindo que qualquer usuári
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **SEU NOME**.
+Desenvolvido por **JOÃO AUGUSTO**.
 
 ---
 
